@@ -72,14 +72,9 @@
         <p class="subtitle">Бортовой журнал Алины и Дяди Кока</p>
 
         <div class="gallery">
-            <!-- АВТОМАТИЧЕСКАЯ ГАЛЕРЕЯ -->
-            {% for image in site.static_files %}
-                {% if image.path contains '/images/' %}
-                    <div class="photo-card">
-                        <img src="{{ image.path }}" alt="Фото">
-                    </div>
-                {% endif %}
-            {% endfor %}
+                   <div class="photo-card">
+            <img src="images/alina1.jpg" alt="Алина">
+        </div>
         </div>
 
         <footer>
