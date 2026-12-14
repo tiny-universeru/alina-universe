@@ -70,7 +70,8 @@
     <div class="container">
         <h1>Наша маленькая вселенная 🪐</h1>
         <p class="subtitle">Бортовой журнал Алины и Дяди Кока</p>
-<div class="gallery">
+
+        <div class="gallery">
     {% for item in site.static_files %}
         {% if item.path contains '/images/' and item.extname == '.jpg' or item.extname == '.png' %}
             <div class="photo-card">
