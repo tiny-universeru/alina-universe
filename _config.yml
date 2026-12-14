@@ -1,3 +1,5 @@
 title: "Наша маленькая вселенная 🪐"
 description: "Семейный архив Алины и Дяди Кока"
 theme: jekyll-theme-minimal
+plugins:
+  - jekyll-default-layout
