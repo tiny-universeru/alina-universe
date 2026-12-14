@@ -2,19 +2,90 @@
 <html lang="ru">
 <head>
     <meta charset="UTF-8">
-    <title>Наша вселенная</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Наша маленькая вселенная 🪐</title>
     <style>
-        body { 
-            background-color: #090a0f; 
-            color: white; 
-            font-family: sans-serif; 
-            text-align: center; 
-            padding-top: 50px;
-            cursor: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"><circle cx="12" cy="12" r="10" fill="%23a5d6ff" stroke="white"/><circle cx="9" cy="10" r="2" fill="white"/><circle cx="15" cy="10" r="2" fill="white"/></svg>') 12 12, auto;
+        body {
+            background-color: #090a0f; /* Темный космос */
+            color: #ffffff;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 20px;
+            text-align: center;
+            /* Курсор-планета */
+            cursor: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="%23a5d6ff" stroke="white" stroke-width="2"/><circle cx="9" cy="10" r="2" fill="white"/><circle cx="15" cy="10" r="2" fill="white"/></svg>') 16 16, auto;
         }
-        h1 { color: #a5d6ff; }
-        .test-box { border: 2px solid red; padding: 20px; margin: 20px auto; width: 80%; }
+
+        h1 {
+            color: #a5d6ff;
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+
+        .subtitle {
+            color: #8892b0;
+            font-size: 1.2rem;
+            margin-bottom: 40px;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        /* Простая галерея */
+        .gallery {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 15px;
+            margin-top: 30px;
+        }
+
+        .photo-card {
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 10px;
+            padding: 5px;
+            width: 200px;
+            height: 200px;
+            overflow: hidden;
+        }
+
+        .photo-card img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+
+        footer {
+            margin-top: 50px;
+            color: #555;
+            font-size: 0.9rem;
+        }
     </style>
 </head>
 <body>
-    <h
+
+    <div class="container">
+        <h1>Наша маленькая вселенная 🪐</h1>
+        <p class="subtitle">Бортовой журнал Алины и Дяди Кока</p>
+
+        <div class="gallery">
+            <!-- АВТОМАТИЧЕСКАЯ ГАЛЕРЕЯ -->
+            {% for image in site.static_files %}
+                {% if image.path contains '/images/' %}
+                    <div class="photo-card">
+                        <img src="{{ image.path }}" alt="Фото">
+                    </div>
+                {% endif %}
+            {% endfor %}
+        </div>
+
+        <footer>
+            Сделано с любовью 💖 | 2026
+        </footer>
+    </div>
+
+</body>
+</html>
