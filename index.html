@@ -2,40 +2,19 @@
 <html lang="ru">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Наша маленькая вселенная 🪐</title>
+    <title>Наша вселенная</title>
     <style>
-        /* --- КОСМИЧЕСКИЙ ФОН --- */
-        body {
-            margin: 0; padding: 0;
-            font-family: 'Segoe UI', sans-serif;
-            background: #090a0f; /* Темный фон на случай если звезды не прогрузятся */
-            color: #e0e6ed;
-            overflow-x: hidden;
-            min-height: 100vh;
+        body { 
+            background-color: #090a0f; 
+            color: white; 
+            font-family: sans-serif; 
+            text-align: center; 
+            padding-top: 50px;
+            cursor: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"><circle cx="12" cy="12" r="10" fill="%23a5d6ff" stroke="white"/><circle cx="9" cy="10" r="2" fill="white"/><circle cx="15" cy="10" r="2" fill="white"/></svg>') 12 12, auto;
         }
-        
-        /* Звезды через CSS градиенты (работает всегда!) */
-        .stars-bg {
-            position: fixed; top: 0; left: 0; width: 100%; height: 100%;
-            z-index: -1; pointer-events: none;
-            background-image: 
-                radial-gradient(white, rgba(255,255,255,.2) 2px, transparent 3px),
-                radial-gradient(white, rgba(255,255,255,.15) 1px, transparent 2px),
-                radial-gradient(white, rgba(255,255,255,.1) 2px, transparent 3px);
-            background-size: 550px 550px, 350px 350px, 250px 250px;
-            background-position: 0 0, 40px 60px, 130px 270px;
-            animation: twinkle 10s infinite alternate;
-        }
-        @keyframes twinkle { from { opacity: 0.8; } to { opacity: 1; } }
-
-        /* --- КУРСОР (Милый шарик/планета) --- */
-        @media (min-width: 768px) {
-            body { cursor: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="%23a5d6ff" stroke="white" stroke-width="2"/><circle cx="9" cy="10" r="2" fill="white"/><circle cx="15" cy="10" r="2" fill="white"/></svg>') 12 12, auto; }
-        }
-
-        /* --- СТИЛИ --- */
-        header { text-align: center; padding: 4rem 1rem; background: rgba(255,255,255,0.05); border-bottom: 1px solid rgba(255,255,255,0.1); }
-        h1 { font-size: 2.5rem; margin: 0; background: linear-gradient(to right, #fff, #a5d6ff); -webkit-background-clip: text; -webkit-text-fill-color: transparent; animation: floatText 3s ease-in-out infinite alternate; }
-        @keyframes floatText { from { transform: translateY(0); } to { transform: translateY(-10px); } }
-        .subtitle { color: #a5d6ff; margin-top: 10px; font-size: 1.2rem
+        h1 { color: #a5d6ff; }
+        .test-box { border: 2px solid red; padding: 20px; margin: 20px auto; width: 80%; }
+    </style>
+</head>
+<body>
+    <h
